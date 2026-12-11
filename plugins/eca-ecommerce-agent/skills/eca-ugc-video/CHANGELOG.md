@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0 (11 Dec 2026)
+- Model choice: every run reads Higgsfield's current video models, keeps the ones that can make a talking ad, always includes Happy Wan and Happy Wan Prime (one take up to 45 s, about a third of Seedance's price) and Seedance 2.5, quotes the ad on each, and lets the member choose. A model new to the product gets a test clip first.
+- Clip lengths follow the chosen model (Happy Wan up to 45 s, Seedance 2.5 up to 30 s) instead of a fixed 4 to 15 s.
+
 ## 1.2.0 (11 Dec 2026)
 - Works on its own. Three ways in: a Creative Strategist script (recommended), the member's own script (with a claims check and the AI-actor check), or a quick script written here from five questions, the Shopify product, the reviews and any brand file (references/standalone-script.md). Every route goes through the read-aloud review first.
 - Only real facts in any script: anything unsourced is [CONFIRM] and never generated unconfirmed.

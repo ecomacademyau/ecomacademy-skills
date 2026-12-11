@@ -11,7 +11,7 @@ block changes what's on screen.
 
 ## Rules
 
-- **4 to 15 seconds each.** That's what one Seedance clip makes. Merge a beat under 4 seconds into
+- **Within the chosen model's clip length** (Seedance 2.5 up to 30 s, Happy Wan up to 45 s; check `models_explore`). Merge a beat under 4 seconds into
   the scene next to it; split anything over 15 at a natural pause or a breath.
 - **Hooks are their own scenes.** Each opening (H1, H2, H3...) is a separate first scene, followed
   by the same body scenes. A hook test then re-renders one short scene per hook, not the whole ad,
@@ -37,8 +37,9 @@ cheapest fix for voice drift.
 - **A job of its own:** each hook (so a hook test re-renders only the hook), a product close-up
   (close-ups drift inside multi-shot jobs), a hard action (a pour into a small opening, a
   two-handed move), anything that changes place or person, and silent B-roll.
-- **Up to 15 seconds per job** until a longer one has passed a test take for this product.
-  Seedance 2.5 can make up to 30 s, but a failed long job loses every beat in it.
+- **Up to 15 seconds per job** until a longer one has passed a test take for this product and model.
+  Happy Wan can make up to 45 s and Seedance 2.5 up to 30 s, and one long take keeps one voice, but a
+  failed long job loses every beat in it.
 - **A failed combined job:** keep the beats that pass, re-roll only the failed beat as its own job.
 
 ## The test take

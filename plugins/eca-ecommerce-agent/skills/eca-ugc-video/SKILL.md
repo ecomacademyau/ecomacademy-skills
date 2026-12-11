@@ -2,10 +2,10 @@
 name: eca-ugc-video
 description: "Turn a script into a finished AI-generated UGC video ad in Higgsfield. Works with an ECA Creative Strategist script, the member's own script, or a quick script it writes from the store and reviews. A person reads the spoken lines aloud and approves a conversational version, then it casts or reuses a researched avatar saved in Higgsfield, groups scenes into as few generations as possible with the same person, product, place and voice, checks a storyboard first, checks every take frame by frame, and edits the clips into one tight video with levelled sound and captions. Every scene should look and sound like a real person filmed it on a phone. Quotes the credit cost against the Higgsfield balance and only generates on a yes. Use whenever someone wants an AI UGC or AI actor ad, a talking-head ad without filming, a script made into an AI video, a reusable AI avatar, or to test hooks without a creator. Needs Higgsfield."
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
-# AI UGC Video v1.2.0
+# AI UGC Video v1.3.0
 
 Turns a script into a finished AI-generated UGC video ad in Higgsfield: the script broken into
 scenes, each scene generated with the same person, product, place and voice, then edited into one
@@ -87,7 +87,7 @@ Break the script into scenes, then group them into jobs, following `references/s
 camera setup: one place, one framing, one action. The strategist's shot list and its 3-5
 second blocks decide where the cuts go; this skill only works out how to render them.
 
-- **Each scene is 4 to 15 seconds**, the range a Seedance clip can make. Merge beats shorter than
+- **Each scene fits the chosen model's clip length** (Seedance 4 to 30 s, Happy Wan 2 to 45 s; check the model). Merge beats shorter than
   4 seconds into their neighbour; split anything longer than 15 at a natural pause.
 - **Each hook is its own opening scene** on the same body scenes, so a hook test re-renders only
   the first scene, not the whole ad.
@@ -132,10 +132,13 @@ If you can't view images in this session, show the board and check it with the m
 
 ## Step 6: Model and credits, then a yes
 
-Follow `references/models-and-credits.md`. Quote every scene with `estimate_video_cost` and give
-the total, for **Seedance 2.5** and for **MAGI-2**, against the balance. Recommend Seedance 2.5
-when the balance covers the whole ad with room for a regeneration or two; MAGI-2 when it doesn't;
-and offer Seedance **drafts** (480p, well under half the price) for a first look.
+Follow `references/models-and-credits.md`. Higgsfield's models change, so check what's on offer
+**every run** (`models_explore`), keep the ones that can make a talking ad (native audio, reference
+images, 9:16), and always include **Happy Wan** and **Happy Wan Prime** (one take up to 45 s, so a
+whole body can be one generation and one voice, at a fraction of Seedance's price), **Seedance 2.5**
+and its drafts. Quote this ad on each with `estimate_video_cost`, show one table (model, whole ad,
+longest clip, notes such as "proven on this product" or "new, test clip first") against the balance,
+recommend one, and **let the member choose**. A model new to the product gets a test clip first.
 
 Show the quote as one table and **wait for a clear yes**. Credits are the member's money: one yes
 covers what was quoted, and every regeneration is asked again.
