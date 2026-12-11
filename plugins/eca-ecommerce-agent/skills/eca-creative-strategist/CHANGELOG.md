@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.0 (11 Dec 2026)
+- After the strategy page, the member chooses how each angle gets made: create it with AI (hands straight to eca-ugc-video), film it yourself (a filming card with must-say lines and phone setup), or hand it to a creator (the creator brief). The choice shapes how the script is written and what's handed over, and shows on the strategy page as "Made by".
+
 ## 1.2.0 (11 Dec 2026)
 - New optional Step 3b, the format study: when the member has vidIQ connected, the strategist finds top-performing Reels and TikToks of the round's format (vidIQ outlier search), watches the best 6 to 20, and writes a one-screen study of how real people film it (camera, first line, text, cuts, sound, product handling, imperfections, proof, ending). Asks first with the vidIQ credit cost; skipped silently without vidIQ or in Quick mode.
 - Studies are saved to ./brand/format-studies/ and reused (topped up) on later rounds.

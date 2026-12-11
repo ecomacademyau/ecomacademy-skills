@@ -78,6 +78,9 @@ Out of scope here: statics and carousels (eca-ad-copywriting and static ad skill
 
 ## 7. Who films and how long
 
+Recommend one of three routes per angle and let the member choose after the strategy page (SKILL.md Step 4.8): **create it with AI** (eca-ugc-video, a saved AI avatar; fastest for hook tests; never for founder stories or real testimonials), **film it yourself** (member, founder or staff), or **hand it to a creator**. The rest of this section is about picking the person when a human films it.
+
+
 | Who | Best for | Watch for |
 |---|---|---|
 | Paid UGC creator | Yapper, demo, us vs them, 3 reasons | Must match who the customer would see as someone like them (situation and lifestyle, never a protected trait as a requirement). Must disclose as paid partnership |
@@ -101,7 +104,7 @@ Value = (dream outcome x how likely it is to work) / (time x effort). The script
 **The job this round:** <job> because <the number>.
 **Not a creative problem:** <landing page / offer / product line, with the number, or "none found">
 
-| # | Angle (person, moment, mechanism) | Stage | Evidence | Scores E/S/D/T | Format | Who films | Length | Closes which gap | Borrows which pattern |
+| # | Angle (person, moment, mechanism) | Stage | Evidence | Scores E/S/D/T | Format | Made by (AI / yourself / creator) | Length | Closes which gap | Borrows which pattern |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | ... | TOF | "31 of 212 reviews..." | 3/3/3/2 | Yapper | Paid creator | 45s | No TOF ad | Long-running problem-led yappers in the category |
 

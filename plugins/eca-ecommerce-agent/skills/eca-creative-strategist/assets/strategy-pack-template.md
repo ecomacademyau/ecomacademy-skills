@@ -33,7 +33,7 @@ For you, not for creators. Mode: {{Full round / Handover}}. Data: {{source, wind
 
 ### Angle {{n}}: {{name}} | {{stage}} | {{format}} | {{length}}
 **Why this angle:** {{evidence in one or two lines}}
-**Who films:** {{creator spec in a few lines}}
+**Made by:** {{Create it with AI (eca-ugc-video, avatar name) / Film it yourself / A creator}} · {{creator or on-camera spec in a few lines}}
 
 **Hooks** (one full take per hook, said word for word)
 
