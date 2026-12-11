@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 (11 Dec 2026)
+- New optional Step 3b, the format study: when the member has vidIQ connected, the strategist finds top-performing Reels and TikToks of the round's format (vidIQ outlier search), watches the best 6 to 20, and writes a one-screen study of how real people film it (camera, first line, text, cuts, sound, product handling, imperfections, proof, ending). Asks first with the vidIQ credit cost; skipped silently without vidIQ or in Quick mode.
+- Studies are saved to ./brand/format-studies/ and reused (topped up) on later rounds.
+- Sponsored posts never supply the format; they're reported as creator ads in the competitor section, which catches ads the Meta Ad Library misses.
+- The study shapes hooks (one working hook shape per angle), the shot list, the creator brief's filming notes and any hand-off to an AI video tool.
+- A video watched through vidIQ in the study counts as watched for the "only reference ads you've seen" rule.
+- Scripts are written conversational, not clipped: full spoken sentences joined the way people talk, contractions, the odd filler, mixed lengths, an out-loud read test (the old "short sentences, fragments" rule produced lines that sounded like copywriting, worse in an AI voice).
+- Scripts for an AI avatar are marked for a person to read aloud and approve before generation; their edits win as long as no claim, number or offer changes.
+
 ## 1.1.0 (5 Nov 2026)
 - Ships in the ECA Marketing Coworker, replacing eca-ugc-scripts. Every ECA skill that handed off to eca-ugc-scripts now hands off here.
 - References brought into line with SKILL.md: competitor research is a message read through the Meta Ads MCP only (no browser, no TikTok Creative Center, no Ad Library links in packs, briefs or checklists), and the store is read through Shopify rather than the browser.

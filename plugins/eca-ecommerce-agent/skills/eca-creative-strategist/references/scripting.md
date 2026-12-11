@@ -4,7 +4,8 @@ Contents: 1. First principles · 2. The spine · 3. Retention and timing · 4. T
 
 ## 1. First principles
 
-- **One person talking to one friend.** Short sentences, contractions, fragments. Write for the ear, not the eye.
+- **One person talking to one friend.** Write for the ear, not the eye: full spoken sentences that run on the way people actually talk, joined with "so", "and", "but", "because", with contractions, the odd filler where a real person would use one ("okay, so", "like", "honestly"), and one oddly specific detail. Not a run of clipped fragments: three short punchy lines in a row reads as copywriting, and spoken by an AI voice it sounds like a robot.
+- **The read-aloud test, out loud.** Read every line at talking speed. If you'd never say it to a mate across the kitchen bench, rewrite it until you would. Mix lengths: a longer line that wanders a little, then a short reaction.
 - **Open raw and mid-thought.** No greeting, no announcement. The product is the turn in the story, never the opener.
 - **Start with a real problem in the customer's words.** Lift phrases straight from reviews and survey answers.
 - **Specific beats clever.** Real moments, real objects, real numbers.
@@ -37,6 +38,10 @@ Rules that hold across formats:
 - Re-hook every 5 to 8 seconds: a new visual, the product turns, someone walks in, a new detail, a change of spot.
 - Read-aloud test: about 2.5 words a second. 30 seconds is about 75 words; 45 seconds about 110; 60 seconds about 150.
 - If it runs long, cut the product explanation to the steps. That's almost always where the fat is.
+
+### Scripts for an AI avatar (eca-ugc-video or any AI video tool)
+
+An AI actor says every word exactly as written, with none of the softening a real creator adds, so the sample script *is* the performance. Write it fully conversational from the start (above), spell numbers the way they're said ("thirty-nine ninety-five"), and mark it **"for an AI avatar: to be read aloud and approved by a person before anything is generated"**. The member, or whoever knows how the buyer talks, reads it out loud and edits it; their edits win, as long as no claim, number or offer changes. Record the approved spoken version in the creative log.
 
 ## 4. Talking points and the sample script
 

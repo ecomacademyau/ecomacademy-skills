@@ -20,7 +20,10 @@ For you, not for creators. Mode: {{Full round / Handover}}. Data: {{source, wind
 {{Top reasons to buy, objections and unanswered questions, each with a count and sample size. 5 to 10 short anonymised quotes with their source.}}
 
 ## 4. What competitors keep paying for
-{{Proven patterns: brand, their message quoted short, days live, versions, what transfers, and which brands the read covered. No Ad Library or snapshot links. Or "skipped in Quick mode".}}
+{{Proven patterns: brand, their message quoted short, days live, versions, what transfers, and which brands the read covered. No Ad Library or snapshot links. Or "skipped in Quick mode". Creator ads found by the format study go here too.}}
+
+### What real videos of this format do (only with a vidIQ format study)
+{{One line on the funnel (searched, kept, watched, credits). 6 to 10 findings, each with a count ("5 of 6 prop the phone on the bench"): camera, first line, on-screen text, cuts, sound, product handling, imperfections, proof, ending. The 3 to 5 best originals by platform and views, one line each on why. Labelled "from vidIQ's analysis". No creators' names or handles. Leave this block out entirely without a study.}}
 
 ## 5. The strategy
 {{The strategy page from strategy.md §9, as approved.}}

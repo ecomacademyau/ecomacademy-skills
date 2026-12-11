@@ -23,7 +23,8 @@ Take the 3 to 6 direct competitors, plus the one big adjacent player if the file
    - Resolve each brand to a page ID first. Use the saved `page_id` from the creative log, or search `search_terms` = the brand's own name with `countries` = the member's market and take the `page_id` whose `page_name` matches. No clear match: say so for that brand and ask the member for the page link. Never substitute whoever came back.
    - Then pull each page with `page_ids`, `countries` and `ad_active_status: "ACTIVE"`.
    - Results come back **newest first, not by reach**, so position in the list means nothing. Lean on the longevity signals below.
-3. **Ads the member describes or pastes in**, from their own scrolling. The only route to what a competitor video actually shows.
+3. **Ads the member describes or pastes in**, from their own scrolling. Without vidIQ, the only route to what a competitor video actually shows.
+4. **Creator ads from the format study** (only when vidIQ is connected and the member said yes to step 3b, `references/format-study.md`). Sponsored posts the study turns up for a direct competitor are often missing from the Ad Library, because the brand runs them through a creator's account. Report them here as "creator ads": what was watched, views, the message and the mechanism shown, and what it means for this brand's swap test.
 
 Category keyword searches are optional extras. Results are mostly unrelated advertisers. List anything new as "found by keyword, not vetted", keep it out of the conclusions, and suggest the member adds it to the brand file if it matters.
 
