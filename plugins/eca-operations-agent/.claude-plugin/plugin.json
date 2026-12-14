@@ -1,8 +1,8 @@
 {
   "name": "eca-operations-agent",
   "displayName": "ECA Operations Coworker",
-  "version": "1.48.3",
-  "description": "Ecommerce Academy Operations Coworker — the daily running of the store. A morning brief that reads Shopify, Meta Ads and your inbox and tells you what needs doing today, a customer service skill that drafts your replies and learns which ones it can handle alone, a landing page builder that installs into your theme, and a skill builder that turns any repeatable task of yours into a reusable skill.",
+  "version": "1.49.0",
+  "description": "Ecommerce Academy Operations Coworker — the daily running of the store. A morning brief that reads Shopify, Meta Ads and your inbox and tells you what needs doing today, a customer service skill that drafts your replies and learns which ones it can handle alone, a landing page builder that installs into your theme, a year planner that maps one campaign and one project to every month on a single ECA-branded page, and a skill builder that turns any repeatable task of yours into a reusable skill.",
   "author": {
     "name": "Ecommerce Academy",
     "email": "brendan@ecomfactory.com.au"
@@ -31,7 +31,11 @@
     "support",
     "inbox",
     "gmail",
-    "email"
+    "email",
+    "planning",
+    "year-planner",
+    "marketing-plan",
+    "marketing-calendar"
   ],
   "skills": "./skills"
 }
